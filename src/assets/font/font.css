@@ -1,0 +1,33 @@
+@font-face {
+    font-family: "Inter";
+    font-weight: 300;
+    font-display: swap;
+    src: url("Inter-ExtraLight.woff2") format(woff2);
+}
+
+@font-face {
+    font-family: "Inter";
+    font-weight: 500;
+    font-display: swap;
+    src: url("Inter-Medium.woff2") format(woff2);
+}
+
+@font-face {
+    font-family: "AR LisuGB Medium";
+    font-display: block;
+    src: url("ARLisuGB-Medium.woff2") format(woff2);
+}
+
+@font-face {
+    font-family: "BlizzardGlobal";
+    font-weight: 400;
+    font-display: block;
+    src: url("BlizzardGlobal.woff2") format(woff2);
+}
+
+@font-face {
+    font-family: "BlizzardGlobal";
+    font-weight: 700;
+    font-display: block;
+    src: url("BlizzardGlobalBoldBlur-Regular.woff2") format(woff2);
+}
